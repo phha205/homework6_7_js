@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="number"
+    id="number_id"
+    placeholder="Nhập số n">
+    <button onclick="submit()">Add number</button>
+    <div id="array"></div>
+    <!-- Tổng số dương  -->
+    <div>
+    <h2>Tính tổng dương</h2>
+    <button onclick="tinhTong()">Tính tổng</button>
+    <h2 id="tongDuong"></h2>
+    </div>
+    <!-- Đếm số dương  -->
+    <div>
+    <h2>Đếm số dương</h2>
+    <button onclick="demSo()">Đếm số</button>
+    <h2 id="soDuong"></h2>
+    </div>
+    <!-- Tìm số nhỏ nhất  -->
+     <h2>Tìm số nhỏ nhất</h2>
+     <button onclick="timMin()">Tìm số nhỏ nhất</button>
+    <h2 id="soMin"></h2>
+    <!-- Tìm số dương nhỏ nhất  -->
+     <h2>Tìm số dương nhỏ nhất</h2>
+     <div id="array2"></div>
+     <button onclick="timMinDuong()">Tìm số dương nhỏ nhất</button>
+     <h2 id="minDuong"></h2>
+     <!-- Tìm số chẳn cuối cùng  -->
+      <h2>Tìm số chẳn cuối cùng</h2>
+      <button onclick="timSoChan()">Tìm số chẳn</button>
+      <h2 id="soChan"></h2>
+      <!-- Đổi chỗ -->
+       <h2>Đổi chỗ 2 giá trị trong mảng theo vị trí</h2>
+       <input type="number"
+       id="index_1"
+       placeholder="Nhập số vị trí 1">
+       <input type="number"
+       id="index_2"
+       placeholder="Nhập số vị trí 2">
+       <button onclick="doiCho()">Đổi chỗ</button>
+       <h2 id="change"></h2>
+       <!-- Sắp xếp tăng dần  -->
+        <h2>Sắp xếp tăng dần</h2>
+        <button onclick="sapXep()">Sắp xếp</button>
+        <h2 id="arrange"></h2>
+        <!-- Tìm số nguyên tố đầu tiên  -->
+         <h2>Tìm số nguyên tố đầu tiên</h2>
+         <button onclick="timSoNguyenTo()">Tìm số nguyên tố</button>
+         <h2 id="prime"></h2>
+        <!-- Đếm số nguyên  -->
+         <h2>Đếm số nguyên</h2>
+         <input type="number"
+         id="soN"
+         placeholder="Nhập số">
+         <button onclick="addNumber()">thêm số</button>
+         <div id="array_2"></div>
+         <br>
+         <div>
+         <button onclick="demSN()">Đếm số nguyên</button>
+        <h2 id="integer"></h2>
+        </div>
+        <!-- So Sánh số lượng số âm và số dương  -->
+         <h2>So Sánh số lượng số âm và số dương</h2>
+         <button onclick="compare()">So sánh</button>
+         <h2 id="results"></h2>
+    <script src="./index.js"></script>
+</body>
+</html>
